@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="search">
+            <input type="text" placeholder="Search Movie..">
+            <button>Search</button>
+            <select id="language-select">
+                <option value="en-US">English</option>
+                <option value="hi-IN">Hindi</option>
+                <option value="te-IN">Telugu</option>
+                <option value="ta-IN">Tamil</option>
+                <option value="ml-IN">Malayalam</option>
+                <option value="kn-IN">Kannada</option>
+                <option value="fr-FR">French</option>
+                <option value="es-ES">Spanish</option>
+                <option value="ja-JP">Japanese</option>
+                <option value="ko-KR">Korean</option>
+            </select>
+        </div>
+
+        <div class="movies-container-fav">
+            <h1>Favorites</h1>
+            <div class="movies-grid">
+                <div class="card" data-id="123456">
+                    <div class="img">
+                        <img
+                            src="https://static.vecteezy.com/system/resources/previews/055/976/703/non_2x/a-vertical-shot-of-a-majestic-rock-cliff-face-photo.jpeg">
+                    </div>
+                    <div class="info">
+                        <h2>Movie Name</h2>
+                        <div class="single-info">
+                            <span>Rate: </span>
+                            <span>10/10</span>
+                        </div>
+                        <div class="single-info">
+                            <span>Release Date: </span>
+                            <span>25-06-2024</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ✅ Modal for movie details -->
+    <div class="modal" id="movie-modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body">
+                <!-- JS will inject movie title, rating, cast, and trailer here -->
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
